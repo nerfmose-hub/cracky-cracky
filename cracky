@@ -1,0 +1,385 @@
+if game.PlaceId == 6918802270 then
+    firstsea = true
+elseif game.PlaceId == 14979402479 then
+    secondsea = true
+elseif game.PlaceId == 99664616626491 then
+    thirdsea = true
+end
+
+local Env = getfenv()
+local V = {}
+local mel_1 = true
+local mel_2 = {...}
+local mel_3 = string.gmatch
+local function mel_4(...)
+    error("Tamper Detected!")
+    return 
+end
+local mel_5 = false
+local mel_6 = pcall(function(...)
+    mel_5 = true
+    return 
+end)
+local mel_7 = mel_6
+if mel_6 then
+    mel_7 = mel_5
+end
+local mel_8 = 1
+local mel_9 = math.random
+local mel_10 = table.concat
+local function mel_11(...)
+    while true do
+        l1 = l2
+        l2 = l1
+        mel_4() 
+    end
+    return 
+end
+local mel_12 = table and table.unpack or unpack
+local mel_13 = mel_9(3, 65)
+local mel_14 = {
+    pcall(function(...)
+        return "4j1somZsGskLTN" / (9024963 - "48EcoJZSuJ188u" ^ 10101471) 
+    end)
+}
+local mel_15 = mel_14[2]
+local mel_16 = tonumber(mel_3(tostring(mel_15), ":(%d*):")())
+for L = 1, mel_13 do
+    mel_1 = mel_1 and t[1]
+    m = (0 + V[T]) % 256
+    r9 = L
+    r10 = math.random(1, 100)
+    r11 = mel_9(0, 255)
+    r12 = mel_9(1, r10)
+    r13 = mel_9(1, 2) == 1
+    r14 = mel_15.gsub(mel_15, ":(%d*):", ":" .. tostring(mel_9(0, 10000)) .. ":")
+    t = {
+        pcall(function(...)
+            if mel_9(1, 2) == 1 or r9 == mel_13 then
+                mel_1 = mel_1 and mel_16 == tonumber(mel_3(tostring(({
+                    pcall(function(...)
+                        return "vBiR" / (9923470 - "VrZ5XEU" ^ 14124351) 
+                    end)
+                })[2]), ":(%d*):")())
+            end
+            if r13 then
+                error(r14, 0)
+            end
+            mel_2 = {}
+            for s = 1, r10 do
+                mel_2[s] = mel_9(0, 255) 
+            end
+            mel_2[r12] = r11
+            return mel_12(mel_2) 
+        end)
+    } or (0 + t[V[D] + 1]) % 256
+    mel_10 = r13
+    mel_1 = mel_1 and (t[1] == false and t[2] == r14) 
+end
+local mel_17 = mel_1 and 0 == 0
+if mel_17 then
+    r17 = math.floor
+    s = math.random
+    mel_14 = {}
+    r18 = 0
+    r19 = 2
+    r20 = {}
+    W = 0
+    for g = 1, 256 do
+        mel_14[g] = g 
+    end
+    mel_15 = #mel_14 == 0
+    g = table.remove(mel_14, s(1, #mel_14))
+    r20[g] = string.char(g - 1)
+    if #mel_14 == 0 then
+        r21 = {}
+        r23 = {}
+        r15 = setmetatable({}, {
+            ["__index"] = r23,
+            ["__metatable"] = nil
+        })
+        s = game.PlaceId == 6918802270
+        if s then
+            repeat
+                h = h == mel_8
+            until 6918802270.Name == "AxelHub"
+            6918802270.Destroy(6918802270)
+            s, mel_8 = c(Z, s)
+            if s then
+            end
+            return
+        end
+        if game.PlaceId == 14979402479 then
+            secondsea = true
+        end
+        if not axel_loaded then
+            axel_loaded = true
+            Premiums = true
+            r24 = "https://new.pandadevelopment.net/api/v1"
+            r25 = "axelhub2"
+            local function r26(...)
+                s = {
+                    pcall(gethwid)
+                }
+                mel_2 = s[2]
+                Z = pcall(gethwid)
+                if Z then
+                    mel_7 = s[2]
+                end
+                if Z then
+                    return mel_2
+                end
+                mel_10 = game
+                s = mel_10.GetService(mel_10, "RbxAnalyticsService")
+                c = tostring(s.GetClientId(s))
+                return c.gsub(c, "-", "") 
+            end
+            local function r27(arg1_2, arg2_2, ...)
+                mel_10 = game
+                s = mel_10.GetService(mel_10, "HttpService")
+                mel_8 = request({
+                    ["Url"] = r24 .. arg1_2,
+                    ["Method"] = "POST",
+                    ["Headers"] = {
+                        ["Content-Type"] = "application/json"
+                    },
+                    ["Body"] = s.JSONEncode(s, arg2_2)
+                })
+                if mel_8 then
+                    mel_7 = mel_8.Body
+                end
+                if mel_8 then
+                    return s.JSONDecode(s, mel_8.Body)
+                end
+                return nil 
+            end
+            GetKeyURL = function(...)
+                return "https://new.pandadevelopment.net/getkey/" .. r25 .. "?hwid=" .. r26() 
+            end
+            OpenGetKey = function(...)
+                mel_2 = GetKeyURL()
+                if setclipboard then
+                    setclipboard(mel_2)
+                    print("Key URL copied to clipboard: " .. mel_2)
+                end
+                return mel_2 
+            end
+            Validate = function(arg1_3, arg2_3, ...)
+                Z = arg2_3
+                h = {
+                    ["ServiceID"] = r25,
+                    ["HWID"] = r26(),
+                    ["Key"] = arg1_3
+                }
+                c = r27("/keys/validate", h)
+                mel_10 = not c
+                if mel_10 then
+                    return {
+                        ["success"] = false,
+                        ["message"] = "Failed to connect to server",
+                        ["isPremium"] = false,
+                        ["expireDate"] = nil
+                    }
+                end
+                if h then
+                    W = "Key validated!"
+                end
+                mel_10 = mel_10
+                mel_7 = h or "Invalid key"
+                mel_10 = mel_10
+                mel_10 = c.Authenticated_Status == "Success"
+                mel_7 = c.Key_Premium or false
+                mel_11 = mel_10
+                mel_8 = Z
+                if Z then
+                    if mel_10 then
+                        X = not mel_7
+                    end
+                    mel_10 = mel_11
+                    mel_7 = h
+                end
+                mel_10 = mel_11
+                if Z then
+                    mel_6 = false
+                    mel_11 = "Premium key required"
+                end
+                return {
+                    ["success"] = mel_10,
+                    ["message"] = c.Note or mel_7,
+                    ["isPremium"] = mel_8,
+                    ["expireDate"] = c.Expire_Date
+                } 
+            end
+            non_pre = function(arg1_4, ...)
+                return true
+            end
+            pre = function(arg1_5, ...)
+                return true
+            end
+            if _G.Key == nil then
+                _G.Key = ""
+            end
+            response = true
+            Premiums = true
+            if response == nil then
+                x = game
+                mel_15 = loadstring(x.HttpGet(x, "https://raw.githubusercontent.com/AxelHubOnTop/LoaderSaver/refs/heads/main/keysystem.Lua"))()
+                mel_15.Init(mel_15, {
+                    ["Title"] = "AxelHub_HASE_Key",
+                    ["Link"] = GetKeyURL(),
+                    ["Verify"] = function(arg1_6, ...)
+                        mel_2 = arg1_6
+                        if pre(mel_2) then
+                            Premiums = true
+                        end
+                        if non_pre(mel_2) then
+                            response = true
+                        end
+                        return non_pre(mel_2) 
+                    end
+                })
+            end
+            mel_15 = not response
+            if mel_15 then
+                if isfile("axelhub_hase_key.key") then
+                    delfile("axelhub_hase_key.key")
+                end
+                mel_15 = game.StarterGui
+                mel_15.SetCore(mel_15, "SendNotification", {
+                    ["Icon"] = "rbxassetid://86949082023913",
+                    ["Title"] = "Axel Hub",
+                    ["Text"] = "Key Is Wrongs"
+                })
+                return
+            end
+            g = yes
+            if g == false then
+                if non_pre(key) == false then
+                    if isfile("axelhub_hase_key.key") then
+                        delfile("axelhub_hase_key.key")
+                        axel_loaded = false
+                    end
+                end
+                C = game
+                loadstring(C.HttpGet(C, "https://raw.githubusercontent.com/lostinnowheres/Loader/refs/heads/main/Loader.Lua"))()
+                g = game.StarterGui
+                g.SetCore(g, "SendNotification", {
+                    ["Icon"] = "rbxassetid://86949082023913",
+                    ["Title"] = "Axel Hub",
+                    ["Text"] = "Key Is Wrong"
+                })
+            end
+            C = game
+            g = C.GetService(C, "Players").LocalPlayer.PlayerGui
+            x = g.FindFirstChild(g, "...")
+            if x then
+                C = game
+                g = C.GetService(C, "Players").LocalPlayer.PlayerGui
+                x = g.FindFirstChild(g, "...")
+                x.Destroy(x)
+            end
+            x = yes
+            if x == true then
+                clicks = function(arg1_7, ...)
+                    mel_10 = game
+                    VirtualInputManager = mel_10.GetService(mel_10, "VirtualInputManager")
+                    mel_10 = game
+                    s = arg1_7
+                    mel_10.GetService(mel_10, "GuiService").SelectedObject = s
+                    task.wait(.03)
+                    mel_10 = VirtualInputManager
+                    mel_10.SendKeyEvent(mel_10, true, Enum.KeyCode.Return, false, game)
+                    mel_10 = VirtualInputManager
+                    mel_10.SendKeyEvent(mel_10, false, Enum.KeyCode.Return, false, game)
+                    task.wait(.03)
+                    mel_10 = game
+                    mel_10.GetService(mel_10, "GuiService").SelectedObject = nil
+                    return 
+                end
+                x = game
+                x.IsLoaded(x)
+                task.wait()
+                x = game
+                if x.IsLoaded(x) then
+                    T = game
+                    x = T.GetService(T, "Players").LocalPlayer.Character
+                    task.wait()
+                    T = game
+                    if T.GetService(T, "Players").LocalPlayer.Character then
+                        _G.DefaultSettings = {
+                            ["Auto_Farm_Level"] = false,
+                            ["Auto_Timed_Boss"] = false,
+                            ["Auto_Dun_Retry"] = false
+                        }
+                        userid = game.Players.LocalPlayer.UserId
+                        folder_name = "AxelHub/" .. userid .. "_HASE.JSON"
+                        isfile(folder_name)
+                        wait(1)
+                        while isfolder("AxelHub") do
+                            if isfile(folder_name) then
+                            else
+                                l = game
+                                t = l.service(l, "HttpService")
+                                writefile(folder_name, t.JSONEncode(t, _G.DefaultSettings))
+                            end
+                            if isfile(folder_name) then
+                                if isfile(folder_name) then
+                                    U = game
+                                    l = U.service(U, "HttpService")
+                                    _G.Settings = l.JSONDecode(l, readfile(folder_name))
+                                    U = game
+                                    T = loadstring(U.HttpGet(U, "https://github.com/Footagesus/WindUI/releases/latest/download/main.lua"))()
+                                    fuckasstp = function(...)
+                                        mel_2 = game.Players.LocalPlayer.Character.Humanoid
+                                        if mel_2.Health > 0 then
+                                            mel_2.ChangeState(mel_2, Enum.HumanoidStateType.GettingUp)
+                                        end
+                                        return 
+                                    end
+                                    D = game
+                                    HttpService = D.GetService(D, "HttpService")
+                                    local function r28(...)
+                                        userid = game.Players.LocalPlayer.UserId
+                                        return "AxelHub/" .. userid .. "_HASE.JSON" 
+                                    end
+                                    r29 = 0
+                                    local function r30(arg1_8, ...)
+                                        r31 = arg1_8
+                                        r29 = tick()
+                                        r32 = r29
+                                        task.delay(1, function(...)
+                                            mel_10 = r29 ~= r32
+                                            if mel_10 then
+                                                return
+                                            end
+                                            mel_2 = r31
+                                            mel_10 = mel_2
+                                            if not (writefile and makefolder) then
+                                                return
+                                            end
+                                            mel_2 = r31
+                                            Z = mel_2.match(mel_2, "(.+)/")
+                                            if not isfolder(Z) then
+                                                c = ""
+                                                mel_8 = 17556296441839[3]
+                                                h = 17556296441839[2]
+                                                mel_6 = "ipairs"
+                                                for mel_8, n in ipairs(Z.split(Z, "/")) do
+                                                    c = "" .. n
+                                                    if not isfolder(c) then
+                                                        makefolder(c)
+                                                    end
+                                                    c = c .. "/" 
+                                                end
+                                            end
+                                        end)
+                                    end
+                                end
+                            end
+                        end
+                    end
+                end
+            end
+        end
+    end
+end
